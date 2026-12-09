@@ -19,25 +19,8 @@
 # least one row and column.
 
 
-from src.is_square import is_squere
-from src.is_integer import is_integrer
-from src.numbers_in_range import numbers_in_range
-from src.check_rows import check_rows
-from src.check_colums import check_colums
-
-
-def check_sudoku(sudoku):
-    if not isinstance(sudoku, list):
-        return False
-    
-    
-    return (
-        is_squere(sudoku)
-        and is_integrer(sudoku)
-        and numbers_in_range(sudoku)
-        and check_rows(sudoku)
-        and check_colums(sudoku)
-    )
+from src.check_sudoku import check_sudoku
+import casos_test.casos_test_sudoku as casosTest
 
 
 if __name__ == "__main__":
