@@ -3,3 +3,5 @@ vscode/
 .mypy_cache/
 .ruff_cache/
 src/__pycache__/
+casos_test/__pycache__/
+
