@@ -2,6 +2,7 @@ import pytest
 from src.check_sudoku import check_sudoku
 import casos_test.casos_test_sudoku as casos_test
 
+@pytest.mark.sudoku_valido
 @pytest.mark.parametrize("sudoku,expected",
                         [ 
                         (casos_test.correcto, True),
